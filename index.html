@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D3 US State Map Data - Sankalp Mucherla Srinath</title>
+    <link rel="stylesheet" href="smucher1.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script defer src="smucher1.js"></script>
+</head>
+<body>
+
+    <h1>D3 US State Map Data</h1>
+    <p>Name: Sankalp Mucherla Srinath | Email: smucher1@asu.edu</p>
+
+    <div class="main-container">
+        
+        <div id="control-panel">
+            <div>
+                <label for="attribute">Attribute:</label>
+                <select id="attribute">
+                    <option value="Total">Total Tax</option>
+                    <option value="Inter">Intergovernmental Expenditure</option>
+                    <option value="debt">Total Debt</option>
+                    <option value="Misc">Miscellaneous General Revenue</option>
+                    <option value="LTax">License tax</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="scale-toggle">All Years Data:</label>
+                <input type="checkbox" id="scale-toggle">
+            </div>
+
+            <div>
+                <label for="year">Year:</label>
+                <input type="range" id="year" min="1992" max="2019" step="1">
+                <span id="year-display">1992</span>
+            </div>
+
+            <div>
+                <button id="play-button">Play</button>
+            </div>
+        </div>
+
+        
+        <div id="visualization">
+            <div id="hex-map">
+                <div class="container-title">US States Hexagon Map</div>
+            </div>
+            <div id="line-chart">
+                <div class="container-title">Changes in States Over Time</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

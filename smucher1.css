@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, p {
+    text-align: center;
+}
+
+.main-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#control-panel {
+    width: 250px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #afa7a7;
+}
+
+#control-panel > div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+select, input[type="range"], button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+#visualization {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#hex-map, #line-chart {
+    width: 100%;
+    height: 350px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.container-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.state-label {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#play-button {
+    background-color: #127af0;
+    color: white;
+    border: none;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.control-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.control-group label {
+    margin-right: 10px;
+    margin-bottom: 0;
+}
+
+#year-display {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    margin: 5px 0;
+}
